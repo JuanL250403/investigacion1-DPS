@@ -16,17 +16,17 @@ export default function Chatot() {
     }
 
     return (
-        <div className="flex items-center justify-center min-h-screen bg-gradient-to-br from-purple-100 to-blue-100 p-4 w-full" >
-            <div className="flex flex-col w-full max-w-2xl h-screen md:h-[600px] bg-white rounded-lg shadow-2xl overflow-hidden p-4 ">
+        <div className="flex items-stretch justify-stretch min-h-screen bg-linear-to-br from-purple-100 to-blue-100 w-full" >
+            <div className="flex flex-col w-full h-screen bg-white overflow-hidden">
                 {/* Messages Container */}
                 <div className="flex-1 overflow-y-auto p-6 space-y-4 bg-gray-50">
                     {messages.map(message => (
                         <div key={message.id} className={`flex ${message.role === 'user' ? 'justify-end' : 'justify-start'}`}>
-                            <div className={`max-w-xs lg:max-w-md xl:max-w-lg px-4 py-2 rounded-lg ${message.role === 'user' ? 'bg-blue-500 text-white rounded-br-none' : 'bg-gray-200 text-gray-900 rounded-bl-none'}`}>
+                            <div className={`w-4/5 lg:w-5/6 xl:w-11/12 px-4 py-2 rounded-lg ${message.role === 'user' ? 'bg-blue-500 text-white rounded-br-none' : 'bg-gray-200 text-gray-900 rounded-bl-none'}`}>
                                 {message.parts.map((part, i) => {
                                     switch (part.type) {
                                         case 'text':
-                                            return <div key={`${message.id}-${i}`} className="break-words letter-spacing: 0.025em;"><Markdown>{part.text}</Markdown></div>;
+                                            return <div key={`${message.id}-${i}`} className="wrap-break-word"><Markdown>{part.text}</Markdown></div>;
                                     }
                                 })}
                             </div>
