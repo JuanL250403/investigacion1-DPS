@@ -11,7 +11,8 @@
   "dependencies": {
     "@ai-sdk/google": "^3.0.29",
     "@ai-sdk/react": "^3.0.88",
-    "ai": "^6.0.86",
+    "@openrouter/ai-sdk-provider": "^2.2.3",
+    "ai": "^6.0.94",
     "next": "16.1.6",
     "react": "19.2.3",
     "react-dom": "19.2.3",

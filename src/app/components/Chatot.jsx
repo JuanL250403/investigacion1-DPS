@@ -13,7 +13,6 @@ export default function Chatot() {
             return;
         sendMessage({ text: prompt });
         setPrompt("");
-        console.log(messages);
     }
 
     return (
